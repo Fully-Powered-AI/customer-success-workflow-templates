@@ -92,6 +92,14 @@
       "directory": "https://fullypowered.ai/workflows/lapsed-customer-win-back/"
     },
     {
+      "id": "policy-renewal-work-list",
+      "name": "Policy renewal work list",
+      "version": "0.1.0",
+      "summary": "Each week, the agency's account manager gets every policy expiring in the window, from the agency management system's expiration report and activity export: what each renewal still needs, who owns it, whether remarketing started on time, and which files have gone quiet. The account manager and producer decide.",
+      "path": "policy-renewal-work-list/",
+      "directory": "https://fullypowered.ai/workflows/policy-renewal-work-list/"
+    },
+    {
       "id": "quarterly-business-review-preparation",
       "name": "Quarterly business review preparation",
       "version": "0.1.0",
